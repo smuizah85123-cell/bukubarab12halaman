@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>مُفْرَدَاتُ جَمَالِ الطَّبِيْعَةِ</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/turn.js@4/turn.min.js"></script>
+  <style>
+    body {
+      background: #e0f7fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    #flipbook {
+      width: 800px;
+      height: 500px;
+    }
+    .page {
+      background: white;
+      border: 2px solid #00897b;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: "Amiri", serif;
+      font-size: 40px;
+      font-weight: bold;
+    }
+    .cover {
+      background: linear-gradient(135deg, #0288d1, #43a047);
+      color: white;
+      font-size: 45px;
+    }
+    .page img {
+      max-width: 100%;
+      max-height: 70%;
+      margin-bottom: 15px;
+      border-radius: 10px;
+    }
+    .thanks {
+      background: linear-gradient(135deg, #81c784, #4fc3f7);
+      color: white;
+      font-size: 50px;
+    }
+  </style>
+</head>
+<body>
+  <div id="flipbook">
+    <!-- Halaman 1: Cover -->
+    <div class="page cover">
+      <h1>مُفْرَدَاتُ جَمَالِ الطَّبِيْعَةِ</h1>
+      <img src="https://img.freepik.com/free-photo/beautiful-nature-landscape-with-mountains_23-2150704124.jpg?w=740" alt="alam">
+    </div>
+    
+    <!-- Halaman 2 -->
+    <div class="page">
+      <img src="https://yiari.or.id/wp-content/uploads/2025/01/Hutan-Musim-5.webp" alt="hutan">
+      <p>غَابَةٌ</p>
+    </div>
+    
+    <!-- Halaman 3 -->
+    <div class="page">
+      <img src="https://www.tirtamandiri.com/wp-content/uploads/2021/01/mckenzie-river-5129717_640.jpg" alt="sungai">
+      <p>نَهْرٌ</p>
+    </div>
+    
+    <!-- Halaman 4 -->
+    <div class="page">
+      <img src="https://edoo.id/wp-content/uploads/2023/12/Negara-Tanpa-Malam-Hari-1024x650.jpg" alt="matahari">
+      <p>شَمْسٌ</p>
+    </div>
+    
+    <!-- Halaman 5 -->
+    <div class="page">
+      <img src="https://static.promediateknologi.id/crop/0x0:0x0/750x500/webp/photo/p2/82/2024/10/18/Hunter-Moon-1182257841.jpg" alt="bulan">
+      <p>قَمَرٌ</p>
+    </div>
+    
+    <!-- Halaman 6 -->
+    <div class="page">
+      <img src="https://img.freepik.com/foto-gratis/bunga-taman-taman-mae-fah-luang-terletak-di-doi-tung-di-chiang-rai-thailand_335224-968.jpg?w=740" alt="taman">
+      <p>بُسْتَانٌ</p>
+    </div>
+    
+    <!-- Halaman 7 -->
+    <div class="page">
+      <img src="https://buddhazine.com/wp-content/uploads/2018/01/Merawat-Ladang-Kita-Oleh-Reza-Iqbal.jpg" alt="ladang">
+      <p>حَقْلٌ</p>
+    </div>
+    
+    <!-- Halaman 8 -->
+    <div class="page">
+      <img src="https://almasoem.sch.id/wp-content/uploads/2023/11/bintang-di-langit.jpg" alt="bintang">
+      <p>نَجْمٌ</p>
+    </div>
+    
+    <!-- Halaman 9 -->
+    <div class="page">
+      <img src="https://aquair.id/wp-content/uploads/2019/07/Jenis-Tanaman-Air-Tawar-Aquascape.jpg" alt="tanaman">
+      <p>نَبَاتَاتٌ</p>
+    </div>
+    
+    <!-- Halaman 10 -->
+    <div class="page">
+      <img src="https://www.sman2lahat.sch.id/images/artikel/gb49.jpg" alt="hujan">
+      <p>مَطَرٌ</p>
+    </div>
+    
+    <!-- Halaman 11 -->
+    <div class="page">
+      <img src="https://gelogia.com/wp-content/uploads/2024/10/solar-system-1080x675.jpg" alt="planet">
+      <p>كَوَاكِبُ</p>
+    </div>
+    
+    <!-- Halaman 12: Penutup -->
+    <div class="page thanks">
+      <p>شُكْرًا جَزِيْلًا</p>
+    </div>
+  </div>
+
+  <script>
+    $("#flipbook").turn({
+      width: 800,
+      height: 500,
+      autoCenter: true
+    });
+  </script>
+</body>
+</html>
